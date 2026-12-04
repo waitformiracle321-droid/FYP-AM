@@ -1,0 +1,10 @@
+{
+  "name": "TechRive ERP Academic",
+  "short_name": "TechRive AM",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B1220",
+  "theme_color": "#1E5AA8",
+  "description": "TechRive ERP Academic Management Module",
+  "orientation": "portrait-primary"
+}

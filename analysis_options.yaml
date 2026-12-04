@@ -1,0 +1,15 @@
+analyzer:
+  exclude:
+    - build/**
+    - web/**
+  errors:
+    deprecated_member_use: ignore
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: false
+    prefer_const_literals_to_create_immutables: false
+    unnecessary_string_interpolations: false
+    use_build_context_synchronously: false
+    avoid_print: true

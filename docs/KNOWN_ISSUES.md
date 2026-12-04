@@ -1,0 +1,11 @@
+# Known Issues and Verification Gaps
+
+- The complete browser-driven audit of every Admin, Student, Teacher, and Parent sidebar page and every dialog has not been completed in this run. The shared modal guards duplicate dismissal and refresh logic preserves the list while dialogs are open, and core Admin module API collections plus linked-record delete protection were smoke-tested. CRUD dialogs, validation messages, pagination, and controller lifecycles still need a hands-on browser pass.
+- Parent route definitions, Bearer-token attachment, server paths, and linked-child authorization were verified in source. Live requests for the parent summary and grades endpoints were not exercised in this environment; verify with the running API after seeding.
+- Full `flutter analyze` exceeded the one-minute command limit and was stopped. Targeted `dart analyze` on all changed Dart files completed with no issues. The backend local `tsc --noEmit` check completed successfully; repeat full `flutter analyze` in a normal development session.
+- No browser-driven end-to-end walkthrough was run. The demo script documents the expected flow, but actual UI/API integration and responsive widths still require a demo pass.
+- Reports export CSV; PDF export is not implemented.
+- The backend has endpoint-level validation in key portal and report flows, but a full audit of input validation and error handling across every administrative route remains outstanding.
+- Password changes are now available to all roles. The settings page's two-factor and notification preferences are still local preferences.
+- Persisted notifications and user-scoped list/unread/read endpoints now exist. Assignment creation, assignment grading, new absences, student registration, and admin enrollment activation generate records. The Flutter notification bell/dropdown is not yet connected in any portal. Announcement/result-publish/low-attendance triggers and notification seed fixtures are not implemented.
+- The seed includes 16 students, five teacher records, four departments/programs, courses across semesters 1–8, linked parents, enrollments, attendance, course grades, assignments/submissions, materials, and timetable entries. Only the designated demo accounts are login credentials; the additional teacher/student records are fixtures.
